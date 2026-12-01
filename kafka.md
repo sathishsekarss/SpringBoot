@@ -1,7 +1,8 @@
 Table of contents
 
 1. [What is kafka ?](#what-is-kafka)
-1. [What is a kafka topic](#what-is-a-kafka-topic)
+1. [What is a kafka topic ?](#what-is-a-kafka-topic)
+1. [What is a kafka producer](#what-is-a-kafka-producer)
 
 ## what-is-kafka
 Apache Kafka is an open-source, distributed event streaming platform used to publish, store, and process streams of real-time data at high scale. Originally created at LinkedIn, it decouples data producers from data consumers so systems can exchange events asynchronously and reliably.
@@ -12,3 +13,6 @@ Apache Kafka is an open-source, distributed event streaming platform used to pub
 A stream of messages belonging to a particular category is called a topic. Data is stored in topics.
 
 Topics are split into partitions. For each topic, Kafka keeps a mini-mum of one partition. Each such partition contains messages in an immutable ordered sequence. A partition is implemented as a set of segment files of equal sizes.
+
+## what-is-a-kafka-producer
+A Kafka producer is a client application that writes (publishes) events or messages to Apache Kafka topics. It acts as the entry point for data into a Kafka cluster, operating independently of consumers so systems stay decoupled and scalable.
